@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+  testng.xml – Configuración de la suite de pruebas Compartamos
+  El SuiteRunner hereda de AbstractTestNGCucumberTests, por lo que
+  TestNG ejecuta los escenarios del .feature de forma nativa.
+-->
+<suite name="Compartamos - Suite Mobile Android" verbose="1" thread-count="1">
+
+    <listeners>
+        <!-- Listener opcional para reportes adicionales -->
+        <!-- <listener class-name="org.testng.reporters.XMLReporter"/> -->
+    </listeners>
+
+    <test name="Tests de Navegador Android">
+        <classes>
+            <class name="com.compartamos.runner.SuiteRunner"/>
+        </classes>
+    </test>
+
+</suite>
+
